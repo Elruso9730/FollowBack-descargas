@@ -17,9 +17,10 @@ Descarga los archivos de ejemplo (usuarios inventados):
 - [demo_1.zip](https://github.com/Elruso9730/FollowBack-descargas/raw/main/demo_1.zip)
 - [demo_2.zip](https://github.com/Elruso9730/FollowBack-descargas/raw/main/demo_2.zip)
 
+> ⚠️ **No descomprimas los archivos.** Cárgalos tal como se descargan, con el botón **Cargar .zip de Instagram** o arrastrándolos a la app.
+
 Carga primero el 1 y después el 2 para ver quién dejó de seguirte.
 Antes de cargar tus datos reales, pulsa **Quitar archivo cargado**.
-
 ---
 Para Windows de 64 bits. Gratis para uso personal.
 Prohibido venderla o redistribuirla. Todos los derechos reservados.
