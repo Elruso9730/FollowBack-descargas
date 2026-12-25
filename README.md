@@ -7,20 +7,24 @@ No pide tu contraseña y todo se queda en tu computadora.
 
 ## Cómo instalar
 1. Descarga el instalador.
-2. Ábrelo. Si Windows muestra un aviso, pulsa **Más información → Ejecutar de todas formas**.
+2. Ábrelo. Si Windows muestra la alerta azul, pulsa **Más información → Ejecutar de todas formas**.
 3. Sigue los pasos y abre FollowBack.
 
 La app te explica cómo descargar tus datos de Instagram.
+
+## ¿No te deja instalarla o usas celular?
+Usa la [versión web](https://elruso9730.github.io/FollowBack-web/), sin instalar nada.
 
 ## ¿Quieres probarla sin usar tus datos?
 Descarga los archivos de ejemplo (usuarios inventados):
 - [demo_1.zip](https://github.com/Elruso9730/FollowBack-descargas/raw/main/demo_1.zip)
 - [demo_2.zip](https://github.com/Elruso9730/FollowBack-descargas/raw/main/demo_2.zip)
 
-> ⚠️ **No descomprimas los archivos.** Cárgalos tal como se descargan, con el botón **Cargar .zip de Instagram** o arrastrándolos a la app.
+> ⚠️ **No descomprimas los archivos.** Cárgalos tal como se descargan.
 
 Carga primero el 1 y después el 2 para ver quién dejó de seguirte.
 Antes de cargar tus datos reales, pulsa **Quitar archivo cargado**.
+
 ---
 Para Windows de 64 bits. Gratis para uso personal.
 Prohibido venderla o redistribuirla. Todos los derechos reservados.
